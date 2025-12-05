@@ -1,0 +1,5 @@
+package com.nt.surya.entity;
+
+public class Employee {
+
+}
