@@ -899,3 +899,69 @@ java.util.concurrent.TimeoutException
 
 !ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:24:10.026
 !MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:48:40.118
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:50:04.101
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:50:29.106
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:51:53.380
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:52:22.747
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:53:36.486
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:54:23.763
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:54:36.806
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:55:22.398
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:55:56.706
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:56:13.866
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:56:38.687
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:56:59.432
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:57:10.938
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-12-08 21:57:27.982
+!MESSAGE Classpath changed for project: SpringBoot_Crud_Project01
+
+!ENTRY org.eclipse.jface 2 0 2025-12-08 21:58:00.675
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-12-08 21:58:00.675
+!MESSAGE A conflict occurred for CTRL+SHIFT+C:
+Binding(CTRL+SHIFT+C,
+	ParameterizedCommand(Command(org.eclipse.tm4e.languageconfiguration.toggleLineCommentCommand,Toggle Line Comment,
+		,
+		Category(org.eclipse.tm4e.languageconfiguration.category,TM4E Language Configuration,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.tm4e.languageconfiguration.toggleLineCommentCommand"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.textEditorScope,,,system)
+Binding(CTRL+SHIFT+C,
+	ParameterizedCommand(Command(org.springframework.tooling.boot.ls.ToggleComment,Toggle Comment,
+		,
+		Category(org.springframework.ide.eclipse.commands,Spring Generic Text Editor,Spring Language Server Commands,true),
+		WorkbenchHandlerServiceHandler("org.springframework.tooling.boot.ls.ToggleComment"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.textEditorScope,,,system)
