@@ -1,0 +1,17 @@
+package com.nt.surya;
+
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+
+import com.nt.surya.repository.EmployeeRepository;
+import com.nt.surya.service.impl.EmployeeServiceImpl;
+
+public class EmployeeServiceTest {
+
+	@Mock
+	private EmployeeRepository employeeRepository;
+
+	@InjectMocks
+	private EmployeeServiceImpl employeeServiceImpl;
+
+}
