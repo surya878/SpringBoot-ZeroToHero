@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.nt.surya.entity.Employee;
+import com.nt.surya.exception.EmployeeNotFoundException;
 import com.nt.surya.repository.EmployeeRepository;
 import com.nt.surya.service.EmployeeService;
 
@@ -39,7 +40,8 @@ public class EmployeeController {
 
 	@GetMapping("/{id}")
 	public Optional<Employee> getById(@PathVariable Long id) {
-		return employeeService.getEmployeeId(id);
+		return Optional.of(employeeRepository.findById(id)
+				.orElseThrow(() -> new EmployeeNotFoundException("Employee with ID" + id + "not Found")));
 	}
 
 	/*
@@ -52,7 +54,7 @@ public class EmployeeController {
 	public Employee update(@PathVariable Long id, @RequestBody Employee employee) {
 
 		Employee existingEmp = employeeRepository.findById(id)
-				.orElseThrow(() -> new RuntimeException("Employee Not Found"));
+				.orElseThrow(() -> new EmployeeNotFoundException("Employee with ID" + id + "Not Found"));
 		// Update Fields
 		existingEmp.setName(employee.getName());
 		existingEmp.setEmail(employee.getEmail());
@@ -63,6 +65,8 @@ public class EmployeeController {
 
 	@DeleteMapping("/{id}")
 	public String delete(@PathVariable Long id) {
+		employeeRepository.findById(id)
+				.orElseThrow(() -> new EmployeeNotFoundException("Employee with ID" + id + "not found"));
 		employeeService.deleteEmployee(id);
 		return "Employee Deleted Successfully";
 	}
